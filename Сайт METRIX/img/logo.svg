@@ -1,0 +1,17 @@
+<svg width="260" height="80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .logo-text {
+        font-family: 'Arial Rounded MT Bold', 'Nunito', 'Segoe UI', sans-serif;
+        font-weight: 900;
+        font-size: 56px;
+        fill: #00AEEF; /* Тот самый светло-голубой цвет */
+        letter-spacing: -1px;
+      }
+    </style>
+  </defs>
+  
+  <circle cx="29" cy="14" r="7" fill="#00AEEF" />
+  
+  <text x="0" y="65" class="logo-text">METRIX</text>
+</svg>

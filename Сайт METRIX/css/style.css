@@ -1,0 +1,1133 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    list-style: none;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+.container {
+    max-width: 1200;
+    padding: 0;
+    margin: 0 auto;
+}
+
+body {
+    padding-top: 50px;
+    font-size: 16px;
+    line-height: 1.3;
+    font-weight: 500;
+    font-family: 'Mulish', sans-serif;
+}
+
+.header__top {
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+}
+
+.logo-img {
+    height: 37px;
+    margin-left: auto;
+    /* Перемещает логотип вправо */
+    margin-right: 30px;
+    /* Отступ справа */
+}
+
+.logo-img-footer{
+    height: 37px; 
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+/* Обычное меню */
+.menu__list {
+    display: flex;
+    color: #212E33;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Элементы меню */
+.menu__item {
+    margin-right: 25px;
+}
+
+/* Бургер-кнопка */
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+}
+
+.burger span {
+    width: 100%;
+    height: 3px;
+    background: #212E33;
+    transition: 0.3s;
+}
+
+.header__content {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 85px 185px 0;
+}
+
+.header__top {
+    position: fixed;
+    /* Фиксируем шапку */
+    top: 0;
+    /* Приклеиваем шапку к верхней части страницы */
+    left: 0;
+    /* Приклеиваем шапку к левому краю */
+    right: 0;
+    /* Приклеиваем шапку к правому краю */
+    z-index: 1000;
+    /* Устанавливаем высокий индекс слоя, чтобы шапка была поверх других элементов */
+    width: 100%;
+    /* Ширина шапки будет 100% от экрана */
+}
+
+.header-text_content {
+    max-width: 525px;
+}
+
+.header__content .title {
+    font-size: 64px;
+    color: #009FDB;
+    font-weight: 1000;
+    font-family: "Unbounded", sans-serif;
+}
+
+
+.header__content .title-text {
+    padding-top: 30px;
+    font-size: 14px;
+    color: #212E33;
+    line-height: 1.8;
+    font-weight: 600;
+}
+
+.button {
+    display: inline-block;
+    background-color: #009FDB;
+    color: #FFFFFF;
+    padding: 12px 32px;
+    border-radius: 24px;
+    font-weight: bold;
+    margin-top: 32px;
+    transition: background 0.3s ease;
+}
+
+.button-vacancy {
+    margin-top: 24px;
+    margin-bottom: 40px;
+    margin-left: 44px;
+}
+
+.button:hover {
+    background-color: #0073cf;
+}
+
+
+.header__content-list {
+    display: flex;
+    justify-content: space-between;
+    max-width: 443px;
+    padding: 0;
+    margin-top: 64px;
+    gap: 40px;
+}
+
+
+.content__item {
+    text-align: left;
+    font-size: 14px;
+    color: #626B6F;
+}
+
+.content__item::before {
+    content: attr(data-number);
+    display: block;
+    font-size: 24px;
+    color: #212E33;
+}
+
+.content__item strong {
+    font-size: 24px;
+    font-weight: bold;
+    color: #212E33;
+    font-family: "Unbounded", sans-serif;
+}
+
+.header__img {
+    max-width: 500px;
+    margin: auto;
+}
+
+.header_mobile__img {
+    display: none;
+}
+
+.content__item:not(:last-child) {
+    border-right: 2px solid #626B6F;
+    padding-right: 37px;
+    /* Добавляем отступ справа от линии */
+}
+
+.logo-container {
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+    height: 80px;
+    background-color: rgba(171, 213, 228, 0.2);
+    align-items: center;
+    position: relative;
+    margin-top: 0px;
+}
+
+.logo-container:hover .logo-track {
+    animation: scroll-right 45s linear infinite;
+}
+
+.logo-track {
+    display: flex;
+    width: max-content;
+}
+
+.logo {
+    height: 50px;
+    margin: 0 20px;
+}
+
+
+@keyframes scroll-right {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.services__content {
+    padding: 60px 185px 80px;
+}
+
+.titleH2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 80px;
+    font-family: "Unbounded", sans-serif;
+    color: #212E33;
+}
+
+.services-catalog {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 950px;
+}
+
+.service {
+    text-align: center;
+    max-width: 350px;
+    padding-left: 10px;
+    overflow: hidden;
+}
+
+.service img {
+    width: 100%;
+}
+
+.service p {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #212E33;
+    font-family: 'Mulish', sans-serif;
+}
+
+.service a {
+    display: block;
+    position: relative;
+    width: 100%;
+}
+
+.service img {
+    width: 100%;
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.service a:hover::after {
+    content: "Читать подробнее";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 99%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(55, 54, 54, 0.7);
+    border-radius: 23px;
+    color: #fff;
+    font-size: 26px;
+    font-family: 'Mulish', sans-serif;
+    opacity: 1;
+    transition: opacity 3s ease-in-out;
+}
+
+.philosophy__content {
+    padding: 60px 185px 48px;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    /* Центрируем элементы */
+}
+
+.card {
+    width: calc(33.333% - 30px);
+    /* Все карточки одинаковой ширины */
+}
+
+/* Если в последнем ряду 2 карточки — центрируем их */
+.card:nth-last-child(2):first-child,
+.card:nth-last-child(2):nth-child(2),
+.card:nth-last-child(1):first-child {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.card {
+    padding: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.titleH3 {
+    font-size: 18px;
+    color: #212E33;
+    margin-bottom: 10px;
+}
+
+
+
+.card p {
+    font-size: 15px;
+    color: #626B6F;
+}
+
+.footer__content {
+    background-color: #EEF7FA;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 65px 185px 25px;
+}
+
+.titleH3-social {
+    margin: 15px 0;
+}
+
+.footer img {
+    margin-bottom: 25px;
+}
+
+
+.footer p,
+.footer a {
+    font-size: 15px;
+    color: #212E33;
+    text-decoration: none;
+    margin-bottom: 7px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.social-icons img {
+    width: 24px;
+    height: 24px;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background: #EEF7FA;
+    border-radius: 8px;
+    padding: 5px;
+    list-style: none;
+    white-space: nowrap;
+    /* Запрещает перенос строк */
+}
+
+.submenu_mail {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background: #fff;
+    border-radius: 8px;
+    padding: 5px;
+    list-style: none;
+    white-space: nowrap;
+    /* Запрещает перенос строк */
+    margin-top: 11px;
+}
+
+
+
+.submenu__link {
+    display: block;
+    width: 100%;
+    /* Позволяет пунктам растягивать родительский контейнер */
+    text-align: left;
+}
+
+
+.submenu a:hover {
+    text-decoration: underline;
+}
+
+.submenu li {
+    margin: 5px 0;
+}
+
+.menu__item--dropdown {
+    position: relative;
+    /* Нужно, чтобы подменю позиционировалось относительно пункта */
+}
+
+.submenu.open {
+    display: block;
+    /* Показываем подменю при добавлении класса .open */
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 200px;
+    align-items: start;
+}
+
+.team-member {
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.team-member:nth-child(odd) {
+    grid-column: 1;
+}
+
+.team-member:nth-child(even) {
+    grid-column: 2;
+    transform: translateY(300px);
+}
+
+.team-member img {
+    width: 80%;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.titleH3_team {
+    font-size: 20px;
+    margin: 10px 0 5px;
+}
+
+.team-member p {
+    font-size: 16px;
+    color: #626B6F;
+}
+
+.team__content {
+    padding: 60px 185px 100px;
+}
+
+.vacancies__content {
+    padding: 60px 185px 100px;
+}
+
+.vacancy {
+    border: 3px solid #009FDB;
+    border-radius: 24px;
+    max-width: 836px;
+    margin-bottom: 24px;
+}
+
+.titleH3-vacancy {
+    font-size: 20px;
+    color: #212E33;
+    margin-bottom: 16px;
+    margin-top: 40px;
+    margin-left: 44px;
+}
+
+.vacancy_text {
+    margin-left: 44px;
+}
+
+.contact__content {
+    padding: 95px 185px 0;
+    display: flex;
+}
+
+.titleH2-contacts {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    font-family: "Unbounded", sans-serif;
+    color: #212E33;
+}
+
+.contact__content img {
+    max-width: 500px;
+}
+
+.contact-info {
+    max-width: 600px;
+}
+
+.contact__content p {
+    margin-bottom: 8px;
+    color: #212E33;
+}
+
+.social-icons-contacts {
+    display: flex;
+    gap: 10px;
+    margin-top: 130px;
+}
+
+.social-icons-contacts img {
+    width: 28px;
+    height: 28px;
+}
+
+.services__content1 {
+    padding: 60px 185px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.service_kol-text {
+    max-width: 700px;
+    font-size: 16px;
+    color: #212E33;
+}
+
+.boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 0;
+}
+
+.box-service {
+    border: 3px solid #009FDB;
+    border-radius: 24px;
+    padding: 20px 40px;
+    max-width: 300px;
+}
+
+.service-text {
+    font-size: 16px;
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    color: #212E33;
+}
+
+.titleH3-service {
+    text-align: center;
+    font-size: 20px;
+    color: #212E33;
+    margin-bottom: 10px;
+}
+
+.box-service2 {
+    border: 3px solid #009FDB;
+    border-radius: 24px;
+    padding: 20px;
+    max-width: 400px;
+}
+
+.service-text2 {
+    font-size: 16px;
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    color: #212E33;
+}
+
+
+.publication__content {
+    padding: 60px 185px 100px;
+}
+
+.publication {
+    border: 3px solid #009FDB;
+    border-radius: 24px;
+    margin-bottom: 24px;
+    padding: 20px;
+    position: relative;
+    padding-bottom: 30px;
+}
+
+.titleH3-publication {
+    font-size: 21px;
+    color: #212E33;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #626B6F;
+}
+
+.publication_text {
+    color: #212E33;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.grid-publication {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 55px;
+}
+
+.publication_link {
+    font-style: italic;
+    color: #009FDB;
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+}
+
+/* feedback*/
+
+.feedback__content {
+    padding: 60px 185px 100px;
+}
+
+.feedback {
+    border: 3px solid #009FDB;
+    border-radius: 24px;
+    margin-bottom: 24px;
+    padding: 20px;
+    position: relative;
+    /* Чтобы внутри можно было зафиксировать .feedback_data */
+    display: flex;
+    flex-direction: column;
+    /* Чтобы содержимое выстраивалось вертикально */
+    justify-content: space-between;
+    /* Распределяет контент, прижимая .feedback_data вниз */
+    height: 100%;
+}
+
+.feedback_data {
+    width: 100%;
+    /* Чтобы .client_feedback и border-top растянулись */
+}
+
+.titleH3-feedback {
+    font-size: 20px;
+    color: #212E33;
+    margin-top: 15px;
+}
+
+.feedback_text {
+    color: #212E33;
+    font-size: 16px;
+}
+
+.grid-feedback {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 55px;
+}
+
+.feedback_link {
+    font-style: italic;
+    color: #009FDB;
+    left: 20px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.client_feedback {
+    border-top: 2px solid #626B6F;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    /* Растягивает линию на всю ширину */
+}
+
+
+.client_feedback img {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    margin-top: 15px;
+}
+
+.client_feedback_content {
+    display: inline;
+    margin-left: 15px;
+}
+
+.feedback_FIO {
+    font-size: 14px;
+    color: #626B6F;
+}
+
+
+.feedback_text::before {
+    content: "“";
+    /* Либо \201C */
+    font-size: 25px;
+    font-weight: bold;
+    margin-right: 3px;
+    color: #009FDB;
+    font-weight: bold;
+}
+
+.feedback_text::after {
+    content: "”";
+    /* Либо \201D */
+    font-size: 25px;
+    color: #009FDB;
+    font-weight: bold;
+    margin-left: 3px;
+}
+
+.service_kol-text ul li {
+    position: relative;
+    align-items: center;
+    padding-left: 25px;
+    /* Добавляем отступ слева */
+}
+
+.service_kol-text ul li::before {
+    content: "✔";
+    font-size: 20px;
+    color: #009FDB;
+    position: absolute;
+    left: 0;
+    /* Выравниваем маркер слева */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.service_kol-text ul {
+    padding-top: 10px;
+}
+
+.telephones{
+    display: flex;
+    flex-direction: row;
+}
+
+.telephones p{
+    padding-right: 25px;
+}
+
+@media (max-width: 768px) {
+    .logo-img {
+        display: none;
+    }
+    .logo-img-footer{
+        height: 35px;
+        margin-bottom: 15px;
+    }
+    .footer img{
+    margin-bottom: 15px;
+    }
+
+    .burger {
+        display: flex;
+        position: absolute;
+        left: 15px;
+        top: 15px;
+        z-index: 1001;
+    }
+    .burger.active {
+        display: none;
+    }
+
+    /* Прячем пункт "О компании" */
+    .menu__item--dropdown > .menu__link {
+        display: none;
+    }
+    /* Прячем обычное меню */
+    .menu__list {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #EEF7FA;
+        padding: 10px;
+        border-radius: 5px;
+        z-index: 999;
+        width: auto;
+        height: 100vh;
+        font-size: 17px;
+    }
+
+    /* Показываем меню при активном классе */
+    .menu__list.active {
+        display: flex;
+    }
+    .menu__list a:hover {
+        text-decoration: underline;
+    }
+
+    /* Делаем все элементы (включая подменю) обычными пунктами */
+    .menu__item {
+        margin: 3px 0px;
+    }
+
+    /* Показываем элементы подменю как обычные пункты */
+    .menu__item--dropdown .submenu {
+        display: block;
+        position: static;
+        padding: 0;
+    }
+
+    .submenu__item {
+        display: block;
+        margin-left: 15px;
+    }
+    
+    .submenu{
+margin: 0;
+    }
+    .submenu__link {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    /* Убираем стрелку, так как подменю теперь не выпадающее */
+    .menu__item--dropdown .arrow-icon {
+        display: none;
+    }
+
+    .logo-container {
+        display: none;
+    }
+
+    .header__content {
+        flex-direction: column; /* Расположить элементы в колонку */
+        align-items: center; /* Центрировать элементы */
+        text-align: center;
+        padding: 15px;
+        padding-bottom: 100px;
+    }
+
+    .header-text_content {
+        padding-top: 25px;
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .header__content .title {
+        font-size: 44px;
+    }
+
+    .header__content .title-text {
+        font-size: 14px;
+        padding-top: 10px;
+    }
+
+    .header__content .button {
+        margin-top: 20px;
+        display: inline-block;
+        background-color: #009FDB;
+        color: #FFFFFF;
+        padding: 12px 32px;
+        border-radius: 24px;
+        font-weight: bold;
+        text-align: left;
+        /* Выравнивание по левому краю */
+    }
+
+    .header__img {
+        display: none;
+    }
+
+    .header_mobile__img {
+        display: flex;
+        width: 75%;
+        padding-left: 30px;
+    }
+
+    .header__content-list {
+        display: none;
+    }
+
+    .services-catalog {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        max-width: 950px;
+    }
+
+    .services__content {
+        padding: 0;
+        padding-top: 25px;
+        padding-bottom: 65px;
+    }
+
+    .service img {
+        width: 75%;
+    }
+
+    .service p {
+        margin-top: 5px;
+        font-size: 19px;
+        color: #212E33;
+        font-family: 'Mulish', sans-serif;
+    }
+
+    .service {
+        padding: 0;
+        padding-bottom: 30px;
+    }
+
+    .titleH2 {
+        padding-left: 20px;
+        margin-bottom: 40px;
+        font-size: 28px;
+    }
+
+    .philosophy__content {
+        padding: 0;
+        padding-top: 25px;
+        padding-bottom: 65px;
+    }
+
+    .grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: calc(100%);
+        padding: 0;
+        }
+
+    .title{
+        padding-bottom: 10px;
+    }
+
+    .footer__content{
+        padding: 15px;
+        padding-top: 25px;
+    }
+    .team__content {
+        padding: 15px;
+    }
+    .team-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        row-gap: 130px;
+        align-items: start;
+        padding-left: 20px;
+    }
+    .team-member:nth-child(odd) {
+        grid-column: 1;
+    }
+    
+    .team-member:nth-child(even) {
+        grid-column: 2;
+        transform: translateY(170px);
+    }
+    .team-member {
+        border-radius: 10px;
+        padding: 5px;
+    }
+    .titleH3_team {
+        font-size: 16px;
+        margin: 5px 0 5px;
+    }
+    
+    .team-member p {
+        font-size: 12px;
+        color: #626B6F;
+    }
+    .team-member img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+    .service a:hover::after {
+        display: none;
+    }
+    .services__content1 {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .service_kol-text p {
+        font-size: 16px;
+        padding-left: 20px;
+    }
+    .service_kol-text ul {
+        font-size: 15px;
+        padding-left: 20px;
+    }
+    .service_kol-text.button{
+        padding-left: 20px;
+    }
+    .service_kol-text ul li::before {
+        content: "✔";
+        font-size: 18px;
+    }
+    .boxes{
+        align-items: center;
+        padding-top: 20px;
+        padding-bottom: 35px;
+    }
+    .box-service {
+        padding: 10px 20px;
+    }
+    .feedback__content {
+        padding: 15px;
+    }
+    .grid-feedback {
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .titleH3-feedback {
+        font-size: 17px;
+        margin-top: 10px;
+    }
+    
+    .feedback_text {
+        font-size: 15px;
+    }
+    .feedback_text::before {
+        font-size: 20px;
+    }
+    .feedback_text::after {
+        font-size: 20px;
+    }
+    .publication__content {
+        padding: 15px 25px;
+    }
+    .grid-publication{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .titleH3-publication{
+        font-size: 18px;
+    }
+    .publication_text{
+        font-size: 16px;
+    }
+    .publication_link{
+        font-size: 15px;
+    }
+    .vacancies__content{
+        padding: 15px 25px;
+
+    }
+    .titleH3-vacancy{
+        margin: 20px;
+    }
+    .vacancy_text{
+        margin-left: 20px;
+    }
+    .button-vacancy{
+        margin: 20px;
+    }
+    .contact__content{
+        padding: 15px;
+    }
+    .contact-image{
+        display: none;
+    }
+    .contact-info{
+        font-size: 14px;
+        line-height: 1.4;
+    }
+    .social-icons-contacts {
+        margin-top: 25px;
+    }
+    .telephones{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 1024px) {
+    .card {
+        width: calc(50%);
+    }
+}
